@@ -364,6 +364,77 @@
       .sobre { grid-template-columns: minmax(0, 280px) 1fr; }
     }
 
+    /* Trabalhos reais */
+    .trabalhos {
+      margin-top: clamp(36px, 7vw, 52px);
+      scroll-margin-top: 24px;
+    }
+
+    .trabalhos-topo {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px 16px;
+      margin-bottom: 6px;
+    }
+
+    .trabalhos h2 {
+      margin: 0;
+      font-size: clamp(1.5rem, 4.5vw, 1.9rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .trabalhos-grupo { margin-top: 26px; }
+
+    .trabalhos-grupo h3 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--menta);
+    }
+
+    .grade-trabalhos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .trabalho-foto {
+      display: block;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid rgba(143, 227, 184, 0.14);
+      background: rgba(255, 255, 255, 0.045);
+      transition: transform 0.16s ease, border-color 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .trabalho-foto:hover {
+      transform: translateY(-2px);
+      border-color: rgba(143, 227, 184, 0.3);
+    }
+
+    .trabalho-foto:focus-visible {
+      outline: 3px solid var(--menta);
+      outline-offset: 3px;
+    }
+
+    .trabalho-foto img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    @media (min-width: 720px) {
+      .grade-trabalhos {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+    }
+
     /* Seção de produtos */
     .produtos {
       margin-top: clamp(36px, 7vw, 52px);
@@ -961,6 +1032,83 @@
           <li><strong>+10</strong><span>anos ensinando</span></li>
           <li><strong>13</strong><span>produtos digitais</span></li>
         </ul>
+      </div>
+    </section>
+
+    <section class="trabalhos" id="trabalhos" aria-labelledby="titulo-trabalhos">
+      <div class="trabalhos-topo">
+        <div>
+          <h2 id="titulo-trabalhos">Trabalhos reais</h2>
+          <p class="introducao">Móveis planejados e sob medida feitos por mim — cozinhas, painéis, lavanderias e ambientes completos. Marceneiro formado desde 1986.</p>
+        </div>
+        <span class="contagem">25 fotos</span>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Cozinhas planejadas</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-01.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-01.jpg" alt="Cozinha planejada sob medida — trabalho 1" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-02.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-02.jpg" alt="Cozinha planejada sob medida — trabalho 2" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-03.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-03.jpg" alt="Cozinha planejada sob medida — trabalho 3" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-04.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-04.jpg" alt="Cozinha planejada sob medida — trabalho 4" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-05.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-05.jpg" alt="Cozinha planejada sob medida — trabalho 5" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-06.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-06.jpg" alt="Cozinha planejada sob medida — trabalho 6" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-07.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-07.jpg" alt="Cozinha planejada sob medida — trabalho 7" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-13.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-13.jpg" alt="Cozinha planejada sob medida — trabalho 13" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Cristaleira e sala de jantar</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-08.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-08.jpg" alt="Cristaleira e sala de jantar planejadas — trabalho 8" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-19.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-19.jpg" alt="Cristaleira e sala de jantar planejadas — trabalho 19" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Home office / bancada de trabalho</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-09.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-09.jpg" alt="Home office com bancada de trabalho planejada — trabalho 9" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-21.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-21.jpg" alt="Home office com bancada de trabalho planejada — trabalho 21" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Lavanderia e área de serviço</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-10.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-10.jpg" alt="Lavanderia e área de serviço planejadas — trabalho 10" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-11.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-11.jpg" alt="Lavanderia e área de serviço planejadas — trabalho 11" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-12.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-12.jpg" alt="Lavanderia e área de serviço planejadas — trabalho 12" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Quarto e espelho</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-15.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-15.jpg" alt="Quarto planejado com espelho — trabalho 15" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Painéis de TV e salas</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-16.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-16.jpg" alt="Painel de TV e sala planejados — trabalho 16" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-17.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-17.jpg" alt="Painel de TV e sala planejados — trabalho 17" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-18.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-18.jpg" alt="Painel de TV e sala planejados — trabalho 18" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-20.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-20.jpg" alt="Painel de TV e sala planejados — trabalho 20" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-22.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-22.jpg" alt="Painel de TV e sala planejados — trabalho 22" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-23.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-23.jpg" alt="Painel de TV e sala planejados — trabalho 23" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-24.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-24.jpg" alt="Painel de TV e sala planejados — trabalho 24" loading="lazy" /></a>
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-25.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-25.jpg" alt="Painel de TV e sala planejados — trabalho 25" loading="lazy" /></a>
+        </div>
+      </div>
+
+      <div class="trabalhos-grupo">
+        <h3>Armários e nichos</h3>
+        <div class="grade-trabalhos">
+          <a class="trabalho-foto" href="assets/trabalhos/trabalho-14.jpg" target="_blank" rel="noopener"><img src="assets/trabalhos/trabalho-14.jpg" alt="Armários e nichos planejados — trabalho 14" loading="lazy" /></a>
+        </div>
       </div>
     </section>
 
